@@ -2,7 +2,7 @@
 
 ## Upstream URL
 
-https://github.com/apple-oss-distributions/apr/tree/apr-42
+https://github.com/apple-oss-distributions/apr/tree/apr-46
 
 ## Updating Source
 
